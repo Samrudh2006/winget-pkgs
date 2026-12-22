@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+PackageIdentifier: Samrudh2006.Drishti
+PackageVersion: 0.3.3
+InstallerType: inno
+Scope: user
+InstallModes:
+- silent
+- silentWithProgress
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Samrudh2006/drishti/releases/download/v0.3.3/Drishti-0.3.3-setup.exe
+  InstallerSha256: 291CC2651CAA12F4C3BDA9BBE401694F6BB1B51461B83C806ED243CC553BCC2F
+  UpgradeBehavior: uninstallPrevious
+  AppsAndFeaturesEntries:
+  - DisplayName: Drishti
+    DisplayVersion: 0.3.3
+    Publisher: Samrudh Dwivedula
+    InstallerType: inno
+ReleaseDate: "2026-12-22"
+ManifestType: installer
+ManifestVersion: 1.28.0
